@@ -1,0 +1,6 @@
+id,location,n,low,high,items,mean,sd,scheme
+EX-01,合成表1第1行,9,1,5,1,1.3,0.9,complete_equal
+EX-02,合成表1第2行,9,1,5,1,1.3,0.7,complete_equal
+EX-03,假设人数改为10的敏感性检查,10,1,5,1,1.3,0.9,complete_equal
+EX-04,合成题均分仅核均值,20,1,5,3,3.15,,complete_equal
+EX-05,缺题处理未知,50,1,5,6,3.40,0.7,unknown

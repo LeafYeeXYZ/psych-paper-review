@@ -1,0 +1,8 @@
+id,location,test,stat,df1,df2,tail,adjustment,op,p
+SIM-01,虚构表 1 行 1,t,-2.00,20,,two,none,=,.059
+SIM-02,虚构表 1 行 2,r,.35,38,,two,none,=,.027
+SIM-03,虚构表 1 行 3,F,4.50,2,24,right,none,<,.001
+SIM-04,虚构表 1 行 4,chisq,6.635,1,,right,none,>,.010
+SIM-05,虚构表 1 行 5,z,1.96,,,two,none,<,.05
+SIM-06,虚构表 1 行 6,t,2.00,20,,two,holm,=,.118
+SIM-07,虚构表 1 行 7,t,2.00,19.6,,two,none,=,.060

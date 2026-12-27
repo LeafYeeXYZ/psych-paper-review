@@ -1,0 +1,6 @@
+paper_id,study,wave,group,denominator,n,site,dates,measures,disclosure,locator
+SIM-ZH-1,S1,T1,all,valid,120,siteA,2021-09,M1,合成研究声明队列甲,表1第1行
+SIM-ZH-1,S1,T2,all,valid,103,siteA,2022-03,M1,合成研究声明队列甲,表1第2行
+SIM-EN-1,S1,T1,all,valid,120,siteA,2021-09,M1,同一合成队列的二次分析,Table 2 row 1
+SIM-EN-1,S1,T2,all,valid,98,siteA,2022-03,M1,另排除五份缺项问卷,Table 2 row 2
+SIM-EN-2,S1,T1,all,target,120,,,M1,样本量计划,合成段落3

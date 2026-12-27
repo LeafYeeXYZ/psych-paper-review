@@ -1,0 +1,4 @@
+analysis_id,variable,X1,X2,Y
+EX-OLS-01,X1,1,.60,.38
+EX-OLS-01,X2,.60,1,.10
+EX-OLS-01,Y,.38,.10,1

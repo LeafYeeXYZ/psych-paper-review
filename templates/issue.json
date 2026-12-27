@@ -1,0 +1,23 @@
+{
+  "issue_id": "",
+  "state": "candidate",
+  "impact": "unknown",
+  "evidence": [{"source_id": "", "locator": "", "observation": ""}],
+  "question": "",
+  "method": "",
+  "exploration": "",
+  "assumptions": "",
+  "reproduction": "",
+  "result": "",
+  "alternative_explanations": "",
+  "limitations": "",
+  "impact_basis": "",
+  "update_check": "",
+  "response_status": "",
+  "reviewer": "",
+  "independent_check": "",
+  "review_notes": "",
+  "public_materials": "",
+  "privacy_rights_checked": false,
+  "history": []
+}

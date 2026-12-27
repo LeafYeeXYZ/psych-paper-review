@@ -1,0 +1,4 @@
+analysis_id,outcome,term,estimate
+EX-OLS-01,Y,X1,.50
+EX-OLS-01,Y,X2,-.20
+EX-OLS-01,Y,R2,.17
