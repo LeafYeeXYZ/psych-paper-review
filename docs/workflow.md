@@ -7,7 +7,7 @@
 | 任务 | 动作 | 按需读取 |
 |---|---|---|
 | 建档或续接 | 新建 `python3 -m review init C`，续接 `python3 -m review status C` 刷新 queue.md | [获取](acquisition.md) |
-| 补件 | 先看 inbox 和缺件清单。AI 用 `python3 -m review fetch C P`，受限接手浏览器 | [下载与入库](acquisition.md#下载与入库) |
+| 补件 | 先看 inbox 和缺件清单。优先用 Chrome 下载全文，受阻时再用其他已认证浏览器或 `fetch` | [下载与入库](acquisition.md#下载与入库) |
 | 审查 | 先读主张及设计，再选取或创造检验。保留反例和不支持猜想的证据 | [单篇](ai_forensic_methodology.md) · [跨文与原始材料](advanced.md) |
 | 记录与复核 | `python3 -m review issue C I` 建单项记录，逐项核实证据、替代解释、隐私与引用范围 | [内部记录](reporting.md#内部) |
 | 交付对外报告 | 逐项预检，用 `report` 生成 HTML，另行导出 PDF，核对两版内容和 PDF 排版，更新并核对集中存放的 PDF 副本 | [生成与交付](reporting.md#生成与交付) |
